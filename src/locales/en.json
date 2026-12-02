@@ -1,0 +1,315 @@
+{
+  "brand": {
+    "name": "ARA",
+    "tagline": "Reliable home and office appliances engineered for everyday living."
+  },
+  "topbar": {
+    "promo": "Get 50% Off on Selected Home Appliances",
+    "shopNow": "Shop Now",
+    "location": "Location",
+    "language": "Language"
+  },
+  "nav": {
+    "categories": "Categories",
+    "deals": "Deals",
+    "whatsNew": "What's New",
+    "delivery": "Delivery",
+    "searchPlaceholder": "Search Appliances (Fridge, TV, AC...)",
+    "account": "Account",
+    "cart": "Cart",
+    "wishlist": "Wishlist",
+    "menu": "Menu",
+    "close": "Close",
+    "viewAll": "View all in {{category}}",
+    "noSuggestions": "No matching appliances found",
+    "searchAll": "Search all results for \"{{query}}\""
+  },
+  "hero": {
+    "headline": "Grab Up to 50% Off On Selected Home & Office Appliances",
+    "cta": "Buy Now",
+    "imageAlt": "ARA home and office appliances collection including double-door fridge, 4K smart TV, and standing air conditioner"
+  },
+  "filters": {
+    "type": "Appliance Type",
+    "category": "Category",
+    "price": "Price",
+    "review": "Review",
+    "color": "Finish",
+    "material": "Material",
+    "offer": "Offer",
+    "allFilters": "All Filters",
+    "sortBy": "Sort by",
+    "clearAll": "Clear all",
+    "apply": "Apply filters",
+    "showingCount": "Showing {{count}} appliance",
+    "showingCount_other": "Showing {{count}} appliances",
+    "allOption": "All",
+    "types": {
+      "fridge-freezer": "Fridges & Freezers",
+      "climate": "AC & Standing Fans",
+      "cooking": "Cookers, Ovens & Microwaves",
+      "tv-audio": "Smart TVs & Speakers",
+      "laundry-iron": "Washers & Pressing Irons",
+      "water-dispenser": "Water Dispensers"
+    },
+    "prices": {
+      "under50": "Under 60,000 FCFA",
+      "50to150": "60,000 – 210,000 FCFA",
+      "150to350": "210,000 – 420,000 FCFA",
+      "over350": "Over 420,000 FCFA"
+    },
+    "reviews": {
+      "4plus": "4.0★ & up",
+      "45plus": "4.5★ & up",
+      "48plus": "4.8★ & up"
+    },
+    "materials": {
+      "stainless": "Stainless Steel",
+      "glass": "Tempered Glass",
+      "aluminum": "Brushed Aluminum",
+      "polymer": "ABS Polymer",
+      "ceramic": "Ceramic Plate"
+    },
+    "offers": {
+      "discount": "On Sale",
+      "freeShipping": "Free Delivery",
+      "newArrival": "New Arrival"
+    },
+    "sortOptions": {
+      "featured": "Featured",
+      "priceAsc": "Price: Low to High",
+      "priceDesc": "Price: High to Low",
+      "rating": "Highest Rated",
+      "newest": "Newest"
+    },
+    "emptyTitle": "No appliances match these filters",
+    "emptyBody": "Try clearing a filter or searching for another home or office appliance."
+  },
+  "home": {
+    "sectionTitle": "Home & Office Appliances For You!",
+    "filteredTitle": "Filtered Appliances",
+    "popularCategories": "Popular Categories",
+    "itemsAvailable": "{{count}} Items Available",
+    "loadMore": "Load More Appliances",
+    "showingProgress": "Showing {{shown}} of {{total}} items"
+  },
+  "product": {
+    "addToCart": "Add to Cart",
+    "addedToCart": "Added",
+    "buyNow": "Buy Now",
+    "addToWishlist": "Add to wishlist",
+    "removeFromWishlist": "Remove from wishlist",
+    "chooseColor": "Choose a Finish",
+    "chooseOption": "Select {{label}}",
+    "quantity": "Quantity",
+    "onlyLeft": "Only <highlight>{{count}} Units</highlight> Left!",
+    "dontMissIt": "Don't miss it",
+    "outOfStock": "Out of stock",
+    "inStock": "In stock",
+    "orMonthly": "or {{amount}}/month",
+    "financingNote": "Suggested payments with 6 months special appliance financing",
+    "freeDelivery": "Free Delivery",
+    "postalPrompt": "Enter your Postal code for Home/Office Delivery Availability",
+    "postalPlaceholder": "e.g. 10001",
+    "check": "Check",
+    "postalAvailable": "Free scheduled appliance delivery available to {{code}} (2–3 business days).",
+    "postalInvalid": "Please enter a valid postal code.",
+    "returnDelivery": "Return Delivery",
+    "returnSummary": "Free 30 days Delivery Returns.",
+    "details": "Details",
+    "returnModalTitle": "30-Day Free Appliance Return Policy",
+    "returnModalBody": "Return any ARA home or office appliance within 30 days of delivery in original packaging for a full refund or free replacement. Pickup scheduling is included at no cost.",
+    "tabs": {
+      "description": "Description",
+      "specifications": "Specifications",
+      "reviews": "Reviews ({{count}})"
+    },
+    "writeReview": "Write a Review",
+    "yourName": "Your name",
+    "yourRating": "Rating",
+    "reviewTitle": "Review title",
+    "reviewComment": "Share your experience with this appliance",
+    "submitReview": "Submit Review",
+    "reviewSubmitted": "Thank you! Your review has been posted.",
+    "similarItems": "Similar Appliances You Might Like",
+    "recentlyViewed": "Recently Viewed",
+    "notFoundTitle": "Appliance not found",
+    "notFoundBody": "We couldn't find the appliance you're looking for."
+  },
+  "breadcrumbs": {
+    "home": "Home",
+    "appliances": "Home & Office Appliances",
+    "shopByType": "Shop by category"
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "miniTitle": "Your Cart ({{count}})",
+    "emptyTitle": "Your cart is empty",
+    "emptyBody": "Explore our refrigerators, smart TVs, air conditioners, cookers, and office appliances to get started.",
+    "continueShopping": "Continue Shopping",
+    "remove": "Remove",
+    "saveForLater": "Save for later",
+    "moveToCart": "Move to Cart",
+    "subtotal": "Subtotal",
+    "discount": "Discount ({{code}})",
+    "delivery": "Delivery",
+    "free": "Free",
+    "tax": "Estimated Tax",
+    "total": "Total",
+    "freeShippingProgress": "Add {{amount}} more for free scheduled delivery",
+    "freeShippingUnlocked": "You unlocked free scheduled appliance delivery!",
+    "promoPlaceholder": "Enter Coupon Code (e.g. ARA10)",
+    "applyCoupon": "Apply Coupon",
+    "removeCoupon": "Remove",
+    "couponApplied": "Promo code {{code}} applied!",
+    "couponInvalid": "Invalid code. Try ARA10 or WELCOME15.",
+    "proceedToCheckout": "Proceed to Checkout",
+    "viewCart": "View Full Cart",
+    "qty": "Qty"
+  },
+  "wishlist": {
+    "title": "Saved Wishlist",
+    "subtitle": "{{count}} saved appliances",
+    "emptyTitle": "Your wishlist is empty",
+    "emptyBody": "Tap the heart icon on any appliance to save it here for later.",
+    "browseProducts": "Browse Appliances"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "reviewSection": "Review Item And Shipping",
+    "deliveryInfo": "Delivery Information",
+    "editInfo": "Edit Information",
+    "saveInfo": "Save Information",
+    "orderSummary": "Order Summary",
+    "paymentDetails": "Payment Details",
+    "placeOrder": "Place Order",
+    "fields": {
+      "fullName": "Full Name",
+      "address": "Address",
+      "city": "City / Town",
+      "zipCode": "Zip Code",
+      "mobile": "Mobile",
+      "email": "Email"
+    },
+    "paymentMethods": {
+      "cod": "Cash on Delivery",
+      "araCard": "ARA Card",
+      "paypal": "PayPal",
+      "card": "Credit or Debit Card"
+    },
+    "cardFields": {
+      "email": "Billing Email*",
+      "holderName": "Card Holder Name*",
+      "cardNumber": "Card Number*",
+      "expiry": "Expiry*",
+      "cvv": "CVV*"
+    },
+    "validation": {
+      "required": "This field is required",
+      "email": "Please enter a valid email address",
+      "phone": "Please enter a valid mobile number",
+      "cardNumber": "Enter a valid 16-digit card number",
+      "expiry": "Use MM/YY format",
+      "cvv": "Enter 3 or 4 digits"
+    },
+    "emptyCartNotice": "Your cart is empty. Add appliances before checking out."
+  },
+  "orderSuccess": {
+    "title": "Order Confirmed!",
+    "subtitle": "Thank you for shopping with ARA. Your appliance delivery is being scheduled.",
+    "orderNumber": "Order Number",
+    "estimatedDelivery": "Estimated Delivery",
+    "shippingTo": "Shipping To",
+    "paymentMethod": "Payment Method",
+    "continueShopping": "Continue Shopping",
+    "viewOrders": "View My Orders"
+  },
+  "account": {
+    "title": "My Account",
+    "welcome": "Welcome, {{name}}",
+    "guest": "Guest Shopper",
+    "signIn": "Sign In",
+    "register": "Create Account",
+    "signOut": "Sign Out",
+    "tabs": {
+      "profile": "Profile",
+      "orders": "My Orders",
+      "addresses": "Addresses",
+      "wishlist": "Wishlist",
+      "preferences": "Language"
+    },
+    "noOrders": "You haven't placed any orders in this session yet.",
+    "orderPlacedOn": "Placed on {{date}}",
+    "statusProcessing": "Preparing dispatch",
+    "languageHint": "Choose your preferred storefront language:",
+    "authTitleSignIn": "Sign in to ARA",
+    "authTitleRegister": "Create your ARA account",
+    "authSubtitle": "Simulated local storefront account — any credentials work.",
+    "nameLabel": "Full Name",
+    "emailLabel": "Email Address",
+    "passwordLabel": "Password",
+    "switchToRegister": "New to ARA? Create an account",
+    "switchToSignIn": "Already have an account? Sign in",
+    "savedAddresses": "Saved Delivery Addresses",
+    "defaultAddress": "Default Address"
+  },
+  "pages": {
+    "dealsTitle": "Special Appliance Deals",
+    "dealsSubtitle": "Curated savings on ARA refrigerators, chest freezers, air conditioners, smart TVs, and kitchen essentials.",
+    "whatsNewTitle": "What's New at ARA",
+    "whatsNewSubtitle": "Fresh home & office appliance arrivals built for quiet reliability and energy efficiency.",
+    "deliveryTitle": "Appliance Delivery & Returns",
+    "deliverySubtitle": "Scheduled home & office delivery, careful placement, and hassle-free 30-day returns.",
+    "searchTitle": "Search Results for \"{{query}}\"",
+    "notFoundCode": "404",
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "The page you are looking for might have been moved or doesn't exist.",
+    "backHome": "Back to Home"
+  },
+  "deliveryPage": {
+    "standardTitle": "Scheduled Home & Office Delivery (2–4 Business Days)",
+    "standardBody": "Free on all appliance orders over {{threshold}}. Flat {{fee}} rate below threshold.",
+    "expressTitle": "Express Dispatch & Room Placement (1–2 Business Days)",
+    "expressBody": "Priority dispatch for refrigerators, freezers, air conditioners, and smart TVs with tracking updates.",
+    "returnsTitle": "30-Day Easy Appliance Returns",
+    "returnsBody": "Not the right fit for your space? Schedule a free pickup return from your account within 30 days."
+  },
+  "footer": {
+    "about": "ARA supplies dependable home and office appliances — from refrigeration and climate control to cooking, laundry, and home entertainment.",
+    "shopHeading": "Appliances",
+    "helpHeading": "Help",
+    "companyHeading": "Company",
+    "newsletterHeading": "Stay in the loop",
+    "newsletterBody": "Get early access to new appliance releases and seasonal offers.",
+    "newsletterPlaceholder": "Your email address",
+    "newsletterButton": "Subscribe",
+    "newsletterSuccess": "You're subscribed! Watch your inbox for ARA updates.",
+    "newsletterInvalid": "Please enter a valid email address.",
+    "copyright": "© {{year}} ARA Home & Office Appliances. All rights reserved.",
+    "links": {
+      "fridges": "Fridges & Freezers",
+      "tvAudio": "Smart TVs & Speakers",
+      "deals": "Deals",
+      "whatsNew": "What's New",
+      "delivery": "Delivery & Returns",
+      "cart": "Shopping Cart",
+      "wishlist": "Wishlist",
+      "account": "My Account",
+      "about": "Our Story",
+      "sustainability": "Energy Efficiency",
+      "careers": "Careers",
+      "contact": "Contact"
+    }
+  },
+  "toasts": {
+    "addedToCart": "Added {{name}} to cart",
+    "removedFromCart": "Removed {{name}} from cart",
+    "addedToWishlist": "Saved {{name}} to wishlist",
+    "removedFromWishlist": "Removed {{name}} from wishlist",
+    "movedToCart": "Moved {{name}} to cart",
+    "languageChanged": "Language switched to English",
+    "signedIn": "Signed in as {{name}}",
+    "signedOut": "Signed out",
+    "addressSaved": "Delivery address updated"
+  }
+}

@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+/*
+ * ARA Design System Tokens
+ * Edit these CSS variables / Tailwind @theme tokens in one place to customize the entire brand palette.
+ */
+@theme {
+  --color-primary: #04382A;
+  --color-primary-hover: #0B4D3B;
+  --color-primary-light: #E8F1EE;
+  --color-accent: #E8891D;
+  --color-star: #16A34A;
+  --color-hero-bg: #FBF0E4;
+  --color-tile-bg: #F5F5F5;
+  --color-surface: #FFFFFF;
+  --color-page-bg: #FFFFFF;
+  --color-muted: #6B7280;
+  --color-border: #E5E7EB;
+
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  a[href] {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide native scrollbar for horizontal carousels that render a custom progress bar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

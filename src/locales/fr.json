@@ -1,0 +1,315 @@
+{
+  "brand": {
+    "name": "ARA",
+    "tagline": "Électroménager fiable pour la maison et le bureau, conçu pour durer."
+  },
+  "topbar": {
+    "promo": "Profitez de -50 % sur une sélection d'appareils ménagers",
+    "shopNow": "Découvrir",
+    "location": "Pays",
+    "language": "Langue"
+  },
+  "nav": {
+    "categories": "Catégories",
+    "deals": "Promotions",
+    "whatsNew": "Nouveautés",
+    "delivery": "Livraison",
+    "searchPlaceholder": "Rechercher (Frigo, TV, Clim...)",
+    "account": "Compte",
+    "cart": "Panier",
+    "wishlist": "Favoris",
+    "menu": "Menu",
+    "close": "Fermer",
+    "viewAll": "Tout voir dans {{category}}",
+    "noSuggestions": "Aucun appareil correspondant",
+    "searchAll": "Voir tous les résultats pour « {{query}} »"
+  },
+  "hero": {
+    "headline": "Jusqu'à 50 % de remise sur nos appareils maison & bureau",
+    "cta": "Acheter maintenant",
+    "imageAlt": "Collection électroménager ARA : réfrigérateur double porte, Smart TV 4K et climatiseur colonne"
+  },
+  "filters": {
+    "type": "Type d'appareil",
+    "category": "Catégorie",
+    "price": "Prix",
+    "review": "Avis",
+    "color": "Finition",
+    "material": "Matériau",
+    "offer": "Offre",
+    "allFilters": "Tous les filtres",
+    "sortBy": "Trier par",
+    "clearAll": "Tout effacer",
+    "apply": "Appliquer",
+    "showingCount": "{{count}} appareil affiché",
+    "showingCount_other": "{{count}} appareils affichés",
+    "allOption": "Tous",
+    "types": {
+      "fridge-freezer": "Réfrigérateurs & Congélateurs",
+      "climate": "Climatisation & Ventilateurs",
+      "cooking": "Cuisinières, Fours & Micro-ondes",
+      "tv-audio": "Smart TV & Enceintes",
+      "laundry-iron": "Lave-linge & Fers à repasser",
+      "water-dispenser": "Fontaines à eau"
+    },
+    "prices": {
+      "under50": "Moins de 60 000 FCFA",
+      "50to150": "60 000 – 210 000 FCFA",
+      "150to350": "210 000 – 420 000 FCFA",
+      "over350": "Plus de 420 000 FCFA"
+    },
+    "reviews": {
+      "4plus": "4,0★ et plus",
+      "45plus": "4,5★ et plus",
+      "48plus": "4,8★ et plus"
+    },
+    "materials": {
+      "stainless": "Acier inoxydable",
+      "glass": "Verre trempé",
+      "aluminum": "Aluminium brossé",
+      "polymer": "Polymère ABS",
+      "ceramic": "Semelle céramique"
+    },
+    "offers": {
+      "discount": "En promotion",
+      "freeShipping": "Livraison gratuite",
+      "newArrival": "Nouveauté"
+    },
+    "sortOptions": {
+      "featured": "En vedette",
+      "priceAsc": "Prix croissant",
+      "priceDesc": "Prix décroissant",
+      "rating": "Mieux notés",
+      "newest": "Plus récents"
+    },
+    "emptyTitle": "Aucun appareil ne correspond à ces critères",
+    "emptyBody": "Essayez de réinitialiser un filtre ou de rechercher un autre appareil électroménager."
+  },
+  "home": {
+    "sectionTitle": "Appareils maison & bureau pour vous !",
+    "filteredTitle": "Sélection filtrée",
+    "popularCategories": "Catégories populaires",
+    "itemsAvailable": "{{count}} articles disponibles",
+    "loadMore": "Charger plus d'appareils",
+    "showingProgress": "{{shown}} sur {{total}} appareils affichés"
+  },
+  "product": {
+    "addToCart": "Ajouter au panier",
+    "addedToCart": "Ajouté",
+    "buyNow": "Acheter maintenant",
+    "addToWishlist": "Ajouter aux favoris",
+    "removeFromWishlist": "Retirer des favoris",
+    "chooseColor": "Choisissez une finition",
+    "chooseOption": "Choisir : {{label}}",
+    "quantity": "Quantité",
+    "onlyLeft": "Plus que <highlight>{{count}} unités</highlight> !",
+    "dontMissIt": "Ne passez pas à côté",
+    "outOfStock": "Rupture de stock",
+    "inStock": "En stock",
+    "orMonthly": "ou {{amount}}/mois",
+    "financingNote": "Paiement suggéré en 6 mensualités sans frais",
+    "freeDelivery": "Livraison gratuite",
+    "postalPrompt": "Saisissez votre code postal pour vérifier la livraison à domicile/bureau",
+    "postalPlaceholder": "ex. 75001",
+    "check": "Vérifier",
+    "postalAvailable": "Livraison programmée gratuite disponible vers {{code}} (2 à 3 jours ouvrés).",
+    "postalInvalid": "Veuillez saisir un code postal valide.",
+    "returnDelivery": "Retours offerts",
+    "returnSummary": "Retours gratuits sous 30 jours.",
+    "details": "Détails",
+    "returnModalTitle": "Politique de retour gratuit sous 30 jours",
+    "returnModalBody": "Retournez tout appareil ARA dans les 30 jours suivant la réception, dans son emballage d'origine, pour un remboursement intégral ou un échange. L'enlèvement est offert.",
+    "tabs": {
+      "description": "Description",
+      "specifications": "Caractéristiques",
+      "reviews": "Avis ({{count}})"
+    },
+    "writeReview": "Rédiger un avis",
+    "yourName": "Votre nom",
+    "yourRating": "Note",
+    "reviewTitle": "Titre de l'avis",
+    "reviewComment": "Partagez votre expérience avec cet appareil",
+    "submitReview": "Publier l'avis",
+    "reviewSubmitted": "Merci ! Votre avis a bien été publié.",
+    "similarItems": "Appareils similaires à découvrir",
+    "recentlyViewed": "Récemment consultés",
+    "notFoundTitle": "Appareil introuvable",
+    "notFoundBody": "Nous n'avons pas trouvé l'appareil que vous recherchez."
+  },
+  "breadcrumbs": {
+    "home": "Accueil",
+    "appliances": "Électroménager Maison & Bureau",
+    "shopByType": "Parcourir par catégorie"
+  },
+  "cart": {
+    "title": "Votre panier",
+    "miniTitle": "Panier ({{count}})",
+    "emptyTitle": "Votre panier est vide",
+    "emptyBody": "Explorez nos réfrigérateurs, Smart TV, climatiseurs, cuisinières et équipements de bureau.",
+    "continueShopping": "Continuer mes achats",
+    "remove": "Supprimer",
+    "saveForLater": "Enregistrer pour plus tard",
+    "moveToCart": "Déplacer vers le panier",
+    "subtotal": "Sous-total",
+    "discount": "Remise ({{code}})",
+    "delivery": "Livraison",
+    "free": "Gratuite",
+    "tax": "TVA estimée",
+    "total": "Total",
+    "freeShippingProgress": "Ajoutez {{amount}} pour profiter de la livraison programmée gratuite",
+    "freeShippingUnlocked": "Vous bénéficiez de la livraison programmée gratuite !",
+    "promoPlaceholder": "Code promo (ex. ARA10)",
+    "applyCoupon": "Appliquer",
+    "removeCoupon": "Retirer",
+    "couponApplied": "Code promo {{code}} appliqué !",
+    "couponInvalid": "Code invalide. Essayez ARA10 ou WELCOME15.",
+    "proceedToCheckout": "Passer à la caisse",
+    "viewCart": "Voir le panier complet",
+    "qty": "Qté"
+  },
+  "wishlist": {
+    "title": "Mes favoris",
+    "subtitle": "{{count}} appareils enregistrés",
+    "emptyTitle": "Votre liste de favoris est vide",
+    "emptyBody": "Cliquez sur le cœur d'un appareil pour le retrouver facilement ici.",
+    "browseProducts": "Parcourir le catalogue"
+  },
+  "checkout": {
+    "title": "Validation de la commande",
+    "reviewSection": "Articles et expédition",
+    "deliveryInfo": "Informations de livraison",
+    "editInfo": "Modifier",
+    "saveInfo": "Enregistrer",
+    "orderSummary": "Récapitulatif de la commande",
+    "paymentDetails": "Mode de paiement",
+    "placeOrder": "Confirmer la commande",
+    "fields": {
+      "fullName": "Nom complet",
+      "address": "Adresse",
+      "city": "Ville",
+      "zipCode": "Code postal",
+      "mobile": "Téléphone mobile",
+      "email": "E-mail"
+    },
+    "paymentMethods": {
+      "cod": "Paiement à la livraison",
+      "araCard": "Carte ARA",
+      "paypal": "PayPal",
+      "card": "Carte bancaire"
+    },
+    "cardFields": {
+      "email": "E-mail de facturation*",
+      "holderName": "Titulaire de la carte*",
+      "cardNumber": "Numéro de carte*",
+      "expiry": "Expiration*",
+      "cvv": "CVV*"
+    },
+    "validation": {
+      "required": "Ce champ est requis",
+      "email": "Veuillez saisir une adresse e-mail valide",
+      "phone": "Veuillez saisir un numéro de téléphone valide",
+      "cardNumber": "Saisissez un numéro de carte à 16 chiffres",
+      "expiry": "Format MM/AA requis",
+      "cvv": "Saisissez 3 ou 4 chiffres"
+    },
+    "emptyCartNotice": "Votre panier est vide. Ajoutez des appareils avant de commander."
+  },
+  "orderSuccess": {
+    "title": "Commande confirmée !",
+    "subtitle": "Merci pour votre confiance. La livraison de vos appareils ARA est en cours de planification.",
+    "orderNumber": "Numéro de commande",
+    "estimatedDelivery": "Livraison estimée",
+    "shippingTo": "Adresse de livraison",
+    "paymentMethod": "Moyen de paiement",
+    "continueShopping": "Continuer mes achats",
+    "viewOrders": "Voir mes commandes"
+  },
+  "account": {
+    "title": "Mon compte",
+    "welcome": "Bonjour, {{name}}",
+    "guest": "Visiteur",
+    "signIn": "Se connecter",
+    "register": "Créer un compte",
+    "signOut": "Se déconnecter",
+    "tabs": {
+      "profile": "Profil",
+      "orders": "Mes commandes",
+      "addresses": "Adresses",
+      "wishlist": "Favoris",
+      "preferences": "Langue"
+    },
+    "noOrders": "Vous n'avez encore passé aucune commande lors de cette session.",
+    "orderPlacedOn": "Passée le {{date}}",
+    "statusProcessing": "En préparation",
+    "languageHint": "Choisissez la langue d'affichage de la boutique :",
+    "authTitleSignIn": "Connexion à ARA",
+    "authTitleRegister": "Créer votre compte ARA",
+    "authSubtitle": "Compte local simulé — saisissez n'importe quels identifiants.",
+    "nameLabel": "Nom complet",
+    "emailLabel": "Adresse e-mail",
+    "passwordLabel": "Mot de passe",
+    "switchToRegister": "Nouveau chez ARA ? Créer un compte",
+    "switchToSignIn": "Déjà inscrit ? Se connecter",
+    "savedAddresses": "Adresses de livraison enregistrées",
+    "defaultAddress": "Adresse par défaut"
+  },
+  "pages": {
+    "dealsTitle": "Promotions Électroménager",
+    "dealsSubtitle": "Remises exclusives sur nos réfrigérateurs, congélateurs coffres, climatiseurs, Smart TV et cuisines.",
+    "whatsNewTitle": "Nouveautés ARA",
+    "whatsNewSubtitle": "Nos derniers appareils maison et bureau basse consommation.",
+    "deliveryTitle": "Livraison & Retours",
+    "deliverySubtitle": "Livraison programmée à domicile ou au bureau et retours gratuits pendant 30 jours.",
+    "searchTitle": "Résultats pour « {{query}} »",
+    "notFoundCode": "404",
+    "notFoundTitle": "Page introuvable",
+    "notFoundBody": "La page que vous recherchez a peut-être été déplacée ou n'existe plus.",
+    "backHome": "Retour à l'accueil"
+  },
+  "deliveryPage": {
+    "standardTitle": "Livraison programmée maison & bureau (2 à 4 jours ouvrés)",
+    "standardBody": "Offerte dès {{threshold}} d'achat. Tarif fixe de {{fee}} en dessous.",
+    "expressTitle": "Livraison express (1 à 2 jours ouvrés)",
+    "expressBody": "Expédition prioritaire pour vos réfrigérateurs, congélateurs, climatiseurs et Smart TV avec suivi.",
+    "returnsTitle": "Retours simples sous 30 jours",
+    "returnsBody": "Un doute ? Planifiez un enlèvement gratuit depuis votre compte sous 30 jours."
+  },
+  "footer": {
+    "about": "ARA propose des appareils électroménagers fiables pour la maison et le bureau : froid, climatisation, cuisson, lavage et home cinéma.",
+    "shopHeading": "Électroménager",
+    "helpHeading": "Aide",
+    "companyHeading": "À propos",
+    "newsletterHeading": "Restez informé",
+    "newsletterBody": "Recevez nos nouveautés électroménager et offres saisonnières en avant-première.",
+    "newsletterPlaceholder": "Votre adresse e-mail",
+    "newsletterButton": "S'inscrire",
+    "newsletterSuccess": "Inscription confirmée ! Vous recevrez bientôt nos actualités.",
+    "newsletterInvalid": "Veuillez saisir une adresse e-mail valide.",
+    "copyright": "© {{year}} ARA Électroménager Maison & Bureau. Tous droits réservés.",
+    "links": {
+      "fridges": "Réfrigérateurs & Congélateurs",
+      "tvAudio": "Smart TV & Enceintes",
+      "deals": "Promotions",
+      "whatsNew": "Nouveautés",
+      "delivery": "Livraison & Retours",
+      "cart": "Panier",
+      "wishlist": "Favoris",
+      "account": "Mon compte",
+      "about": "Notre histoire",
+      "sustainability": "Efficacité énergétique",
+      "careers": "Carrières",
+      "contact": "Contact"
+    }
+  },
+  "toasts": {
+    "addedToCart": "{{name}} ajouté au panier",
+    "removedFromCart": "{{name}} retiré du panier",
+    "addedToWishlist": "{{name}} ajouté aux favoris",
+    "removedFromWishlist": "{{name}} retiré des favoris",
+    "movedToCart": "{{name}} déplacé vers le panier",
+    "languageChanged": "Langue changée en français",
+    "signedIn": "Connecté en tant que {{name}}",
+    "signedOut": "Déconnecté",
+    "addressSaved": "Adresse de livraison mise à jour"
+  }
+}
